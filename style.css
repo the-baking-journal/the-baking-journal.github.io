@@ -1,107 +1,222 @@
 
+/* THE BAKING JOURNAL 🎀 */
+
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-  background-color: #faf7f2;
-  color: #493d35;
-  font-family: Georgia, serif;
+    background-color: #faf7f2;
+    color: #493d35;
+    font-family: Georgia, serif;
 }
 
+/* HEADER */
+
 header {
-  background-color: #eee3d8;
-  text-align: center;
-  padding: 90px 20px;
+    background-color: #eee3d8;
+    text-align: center;
+    padding: 100px 20px;
 }
 
 .small-title {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  letter-spacing: 3px;
-  color: #96766b;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #b18483;
+    margin-bottom: 35px;
 }
 
-h1 {
-  font-size: 58px;
-  font-weight: normal;
-  margin: 25px 0;
+header h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: normal;
+    margin-bottom: 30px;
 }
 
-header p:last-child {
-  font-size: 17px;
-  color: #806c61;
+header p {
+    font-size: 22px;
+    color: #806e65;
 }
+
+/* RECIPE COLLECTION */
 
 main {
-  max-width: 1100px;
-  margin: 65px auto;
-  padding: 0 25px;
+    max-width: 1400px;
+    margin: auto;
+    padding: 90px 40px;
 }
 
-main h2 {
-  font-size: 34px;
-  font-weight: normal;
-  margin-bottom: 12px;
+h2 {
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 20px;
 }
 
 main > p {
-  color: #88786e;
+    color: #88796f;
+    font-size: 19px;
+    margin-bottom: 45px;
 }
 
-#search {
-  width: 100%;
-  padding: 16px;
-  margin: 30px 0;
-  border: 1px solid #ddcec2;
-  background: white;
-  font-size: 15px;
-  outline: none;
+/* SEARCH BAR */
+
+input {
+    width: 100%;
+    padding: 20px;
+    border: 1px solid #ddc9bd;
+    background: white;
+    font-size: 17px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 45px;
+    outline-color: #c99b9e;
 }
 
+input:focus {
+    border-color: #c99b9e;
+}
+
+/* RECIPE CARDS */
+
+#recipe-list,
 .recipe-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
 }
 
 .recipe-card {
-  background: white;
-  padding: 28px;
-  border: 1px solid #eee5dc;
-  transition: 0.3s;
+    background: white;
+    border: 1px solid #eaded5;
+    padding: 30px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
 }
 
 .recipe-card:hover {
-  transform: translateY(-5px);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(90, 65, 55, 0.10);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 25px;
 }
 
 .recipe-card h3 {
-  font-size: 24px;
-  font-weight: normal;
-  margin: 14px 0;
+    font-size: 27px;
+    font-weight: normal;
+    margin: 15px 0;
 }
 
 .recipe-card p {
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  line-height: 1.7;
-  color: #88786e;
+    color: #88796f;
+    line-height: 1.8;
 }
 
-.category {
-  color: #b18483;
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+.recipe-category {
+    color: #b18483;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
+
+/* BUTTONS */
+
+button {
+    background: #d9b6b4;
+    color: #493d35;
+    border: none;
+    padding: 14px 25px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #c99b9e;
+}
+
+/* RECIPE DETAILS */
+
+.recipe-details {
+    background: white;
+    padding: 40px;
+    line-height: 2;
+    border: 1px solid #eaded5;
+}
+
+.recipe-details h2,
+.recipe-details h3 {
+    margin: 25px 0 15px;
+}
+
+.recipe-details li {
+    margin-left: 25px;
+    padding: 5px;
+}
+
+/* ADD RECIPE SECTION */
+
+.add-recipe {
+    background: #f1e5e2;
+    padding: 45px;
+    margin-top: 70px;
+}
+
+.add-recipe input,
+.add-recipe textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #ddc9bd;
+    font-family: Arial, sans-serif;
+}
+
+/* FOOTER */
 
 footer {
-  background: #eee3d8;
-  text-align: center;
-  padding: 35px;
-  color: #806c61;
+    background: #eee3d8;
+    text-align: center;
+    padding: 45px 20px;
+    color: #806e65;
+    line-height: 2;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+    header {
+        padding: 75px 15px;
+    }
+
+    header p {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 55px 20px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    #recipe-list,
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe-card img {
+        height: 240px;
+    }
 }
