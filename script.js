@@ -54,7 +54,12 @@ const recipes = [
     name: "Chocolate Banana Bread",
     category: "Breads",
     description: "Homemade banana bread with chocolate."
-  }
+  },
+  {
+    name: "Apple Pie"
+      category: "Pies"
+description: "A classic homemade apple pie with a buttery crust and cinnamon aplle filling."
+}
 ];
 
 const recipeList = document.getElementById("recipe-list");
