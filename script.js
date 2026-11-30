@@ -56,9 +56,9 @@ const recipes = [
     description: "Homemade banana bread with chocolate."
   },
   {
-    name: "Apple Pie"
-      category: "Pies"
-description: "A classic homemade apple pie with a buttery crust and cinnamon aplle filling."
+    name: "Apple Pie",
+      category: "Pies",
+description: "A classic homemade apple pie with a buttery crust and cinnamon apple filling.",
 }
 ];
 
