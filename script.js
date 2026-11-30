@@ -3,12 +3,12 @@ const recipes = [
   {
     name: "Chocolate Chip Cookies",
     category: "Cookies",
-    description: "Classic homemade chocolate chip cookies."
+    description: "Classic homemade cookies with delicious chocolate chips."
   },
   {
     name: "Cinnamon Rolls",
     category: "Pastries",
-    description: "Soft, fluffy cinnamon rolls made from scratch."
+    description: "Soft, fluffy cinnamon rolls with a sweet cream cheese frosting."
   },
   {
     name: "Lemon Loaf",
@@ -18,99 +18,81 @@ const recipes = [
   {
     name: "Perfect Cheesecake",
     category: "Cakes",
-    description: "A creamy homemade cheesecake."
-  },
-  {
-    name: "Banana Bread Chocolate Chip Cookies",
-    category: "Cookies",
-    description: "Banana bread meets chocolate chip cookies."
-  },
-  {
-    name: "Cookie Dough Banana Bread",
-    category: "Breads",
-    description: "Banana bread with cookie dough flavours."
+    description: "Rich, creamy and smooth homemade cheesecake."
   },
   {
     name: "Snickerdoodle Cookies",
     category: "Cookies",
-    description: "Soft cinnamon sugar cookies."
-  },
-  {
-    name: "Cinnamon Roll Cookies",
-    category: "Cookies",
-    description: "Cookies inspired by cinnamon rolls."
+    description: "Soft cinnamon sugar cookies with a delicious flavour."
   },
   {
     name: "Biscoff Cookies",
     category: "Cookies",
-    description: "Delicious Biscoff-inspired cookies."
+    description: "Soft and chewy cookies filled with Lotus Biscoff."
+  },
+  {
+    name: "Cinnamon Roll Cookies",
+    category: "Cookies",
+    description: "Delicious cookies inspired by classic cinnamon rolls."
   },
   {
     name: "Chewy Blondies",
-    category: "Bars",
-    description: "Soft and chewy homemade blondies."
+    category: "Desserts",
+    description: "Buttery, soft and chewy golden blondies."
   },
   {
     name: "Brown Butter Brownies",
-    category: "Brownies",
+    category: "Desserts",
     description: "Rich chocolate brownies with brown butter."
+  },
+  {
+    name: "Biscoff Banana Bread",
+    category: "Breads",
+    description: "Moist banana bread with delicious Biscoff spread."
   },
   {
     name: "Chocolate Banana Bread",
     category: "Breads",
-    description: "Moist chocolate banana bread."
-  },
-  {
-    name: "Lotus Banana Bread",
-    category: "Breads",
-    description: "Banana bread with Biscoff and a Biscoff glaze."
-  },
-  {
-    name: "Apple Pie",
-    category: "Pies",
-    description: "Classic apple pie with cinnamon-spiced apples and buttery crust."
-  },
-  {
-    name: "Pinterest Recipe",
-    category: "Other",
-    description: "A recipe saved from Pinterest."
+    description: "Homemade banana bread with chocolate."
   }
 ];
 
 const recipeList = document.getElementById("recipe-list");
-const search = document.getElementById("search");
+const searchInput = document.getElementById("search");
 
-function showRecipes(items) {
+function displayRecipes(recipeArray) {
   recipeList.innerHTML = "";
 
-  items.forEach(recipe => {
+  if (recipeArray.length === 0) {
+    recipeList.innerHTML =
+      "<p class='no-results'>No recipes found. Try another search ♡</p>";
+    return;
+  }
+
+  recipeArray.forEach(recipe => {
     const card = document.createElement("article");
     card.className = "recipe-card";
 
-    const category = document.createElement("span");
-    category.className = "category";
-    category.textContent = recipe.category;
+    card.innerHTML = `
+      <p class="recipe-category">${recipe.category}</p>
+      <h3>${recipe.name}</h3>
+      <p class="recipe-description">${recipe.description}</p>
+      <span class="recipe-link">Explore recipe →</span>
+    `;
 
-    const title = document.createElement("h3");
-    title.textContent = recipe.name;
-
-    const description = document.createElement("p");
-    description.textContent = recipe.description;
-
-    card.append(category, title, description);
     recipeList.appendChild(card);
   });
 }
 
-search.addEventListener("input", () => {
-  const term = search.value.toLowerCase();
+searchInput.addEventListener("input", function () {
+  const searchTerm = this.value.toLowerCase();
 
-  const filtered = recipes.filter(recipe =>
-    recipe.name.toLowerCase().includes(term) ||
-    recipe.category.toLowerCase().includes(term)
+  const filteredRecipes = recipes.filter(recipe =>
+    recipe.name.toLowerCase().includes(searchTerm) ||
+    recipe.category.toLowerCase().includes(searchTerm)
   );
 
-  showRecipes(filtered);
+  displayRecipes(filteredRecipes);
 });
 
-showRecipes(recipes);
+displayRecipes(recipes);
