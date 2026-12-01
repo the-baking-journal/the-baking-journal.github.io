@@ -6,7 +6,7 @@ const recipes = [
     ingredients: [
       "168 g unsalted butter", "1 cup brown sugar", "¼ cup granulated sugar",
       "1 large egg and 1 egg yolk", "1 tbsp vanilla extract",
-      "1¾ cups all-purpose flour", "¾ tsp baking soda", "¾ tsp salt",
+      "1¾ cups all -purpose flour", "¾ tsp baking soda", "¾ tsp salt",
       "1 tsp cinnamon", "1¼ cups chocolate chips", "Flaky sea salt, optional"
     ],
     instructions: [
@@ -22,7 +22,7 @@ const recipes = [
       "Sprinkle with flaky salt if desired. Allow to cool before serving."
     ],
     source: null,
-    images: ["images/chocolate-chip-cookies.jpg"]
+    images: ["images/IMG_0522.jpeg"]
   },
   {
     name: "Cinnamon Rolls",
@@ -56,7 +56,7 @@ const recipes = [
       "Cool the rolls for about 10 minutes, drizzle with frosting and serve."
     ],
     source: "https://tasty.co/article/hannahloewentheil/cinnamon-rolls-from-scratch-recipe-tips",
-    images: ["images/cinnamon-rolls.jpg"]
+    images: ["images/IMG_8046.jpeg"]
   },
   {
     name: "Lemon Loaf",
@@ -83,7 +83,7 @@ const recipes = [
       "Cool the loaf completely, then pour the glaze over it."
     ],
     source: "https://bromabakery.com/lemon-loaf-starbucks-copycat/",
-    images: ["images/lemon-loaf.jpg"]
+    images: ["images/IMG_0376.webp"]
   },
   {
     name: "Perfect Cheesecake",
@@ -112,7 +112,7 @@ const recipes = [
       "Remove the springform rim and serve chilled."
     ],
     source: "https://bromabakery.com/perfect-cheesecake/",
-    images: ["images/cheesecake-1.jpg", "images/cheesecake-2.jpg"]
+    images: ["images/fbaf059d-8bb5-4bcb-9f1f-7727da2dbf33.jpeg"]
   },
   {
     name: "Banana Bread Chocolate Chip Cookies",
@@ -138,7 +138,7 @@ const recipes = [
       "Allow to cool before serving."
     ],
     source: "https://bromabakery.com/banana-bread-chocolate-chip-cookies/",
-    images: ["images/banana-bread-cookies.jpg"]
+    images: ["images/IMG_0377.webp"]
   },
   {
     name: "Cookie Dough Banana Bread",
@@ -170,7 +170,7 @@ const recipes = [
       "Cool completely before slicing."
     ],
     source: "https://organicallyaddison.com/cookie-dough-banana-bread/",
-    images: ["images/cookie-dough-banana-bread.jpg"]
+    images: ["images/IMG_0378.jpeg"]
   },
   {
     name: "Snickerdoodle Cookies",
@@ -195,7 +195,7 @@ const recipes = [
       "Allow to cool on the tray before serving."
     ],
     source: null,
-    images: ["images/snickerdoodle-cookies.jpg"]
+    images: ["images/IMG_0379.jpeg"]
   },
   {
     name: "Cinnamon Roll Cookies",
@@ -228,7 +228,7 @@ const recipes = [
       "Drizzle over the cooled cookies."
     ],
     source: "https://bromabakery.com/cinnamon-roll-cookies/",
-    images: ["images/cinnamon-roll-cookies.jpg"]
+    images: ["images/IMG_7855.jpeg"]
   },
   {
     name: "Biscoff Lotus Cookies",
@@ -252,7 +252,7 @@ const recipes = [
       "Allow the cookies to cool before serving."
     ],
     source: null,
-    images: ["images/biscoff-lotus-cookies.jpg"]
+    images: ["images/IMG_0520.png"]
   },
   {
     name: "Chewy Blondies",
@@ -276,7 +276,7 @@ const recipes = [
       "Allow to cool completely before cutting into squares."
     ],
     source: "https://bromabakery.com/the-best-chewy-blondies/",
-    images: ["images/chewy-blondies.jpg"]
+    images: ["images/IMG_0381.jpeg"]
   },
   {
     name: "Brown Butter Brownies",
@@ -301,7 +301,7 @@ const recipes = [
       "Cool completely before slicing."
     ],
     source: "https://bromabakery.com/brown-butter-brownies/",
-    images: ["images/brown-butter-brownies.jpg"]
+    images: ["images/IMG_0382.jpeg"]
   },
   {
     name: "Chocolate Banana Bread",
@@ -326,7 +326,7 @@ const recipes = [
       "Cool in the pan for 5–10 minutes, then transfer to a rack to cool."
     ],
     source: "https://tastesbetterfromscratch.com/chocolate-banana-bread/",
-    images: ["images/chocolate-banana-bread.jpg"]
+    images: ["images/IMG_0383.jpeg"]
   },
   {
     name: "Biscoff Banana Bread",
@@ -352,7 +352,7 @@ const recipes = [
       "Drizzle the glaze over the cooled banana bread."
     ],
     source: null,
-    images: ["images/biscoff-banana-bread.jpg"]
+    images: ["images/IMG_0519.png"]
   },
   {
     name: "Apple Pie",
@@ -380,7 +380,7 @@ const recipes = [
       "Allow the pie to cool for about 1 hour before slicing."
     ],
     source: null,
-    images: ["images/apple-pie.jpg"]
+    images: ["images/IMG_8284.jpeg"]
   }
 ];
 
