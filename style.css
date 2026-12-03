@@ -425,3 +425,74 @@ a:hover {
     height: 240px;
   }
 }
+
+/* WINTER WIDGET BOXES */
+
+.winter-widgets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 35px 0 45px;
+}
+
+.winter-widget {
+  min-height: 190px;
+  padding: 28px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.widget-icon {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.widget-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin: 0 0 12px;
+}
+
+.winter-widget h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: normal;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+
+.winter-widget p:last-child {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.christmas-widget {
+  background: #713b36;
+  color: #fff4e7;
+}
+
+.recipe-widget {
+  background: #304333;
+  color: #fff4e7;
+}
+
+.snow-widget {
+  background: #e8dfd4;
+  color: #49372f;
+}
+
+.quote-widget {
+  background: #d7c2a5;
+  color: #49372f;
+}
+
+@media (max-width: 650px) {
+  .winter-widgets {
+    grid-template-columns: 1fr;
+  }
+}
+
