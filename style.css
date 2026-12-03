@@ -495,4 +495,47 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+/* FIX WINTER WIDGET BOXES */
 
+.winter-widgets {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+    margin: 35px 0 45px !important;
+}
+
+.winter-widget {
+    min-height: 190px;
+    padding: 28px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.christmas-widget {
+    background: #713b36 !important;
+    color: #ffffe7 !important;
+}
+
+.recipe-widget {
+    background: #304333 !important;
+    color: #ffffe7 !important;
+}
+
+.snow-widget {
+    background: #e8dfd4 !important;
+    color: #49372f !important;
+}
+
+.quote-widget {
+    background: #d7c2a5 !important;
+    color: #49372f !important;
+}
+
+@media (max-width: 650px) {
+    .winter-widgets {
+        grid-template-columns: 1fr !important;
+    }
+}
